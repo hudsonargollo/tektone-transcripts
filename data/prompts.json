@@ -1,0 +1,122 @@
+[
+  {
+    "slug": "ata-estruturada-com-itens-de-acao",
+    "title": "Gerador de ata estruturada com itens de ação",
+    "category": "executive-business",
+    "categoryLabel": "Executivo & Negócios",
+    "description": "Transforma qualquer transcrição de reunião em uma ata profissional, com resumo executivo, decisões tomadas e próximos passos atribuídos.",
+    "useCases": [
+      "Reuniões de diretoria ou alinhamento estratégico",
+      "Chamadas de projeto com múltiplos responsáveis",
+      "Reuniões semanais de equipe com follow-ups"
+    ],
+    "tags": ["reunião", "ata", "itens de ação", "executivo"],
+    "featured": true,
+    "prompt": "Você é um assistente especializado em documentação corporativa.\n\nAnalise a transcrição abaixo e gere uma ata de reunião estruturada contendo:\n\n1. **Resumo executivo** (máximo 3 frases)\n2. **Participantes identificados**\n3. **Tópicos discutidos** (bullet points)\n4. **Decisões tomadas** (liste cada decisão claramente)\n5. **Itens de ação** (formato: RESPONSÁVEL — TAREFA — PRAZO)\n6. **Próxima reunião** (se mencionada)\n\nRegras:\n- Tom formal e objetivo\n- Se o prazo não for mencionado, indique \"A definir\"\n- Destaque divergências ou pontos em aberto\n\nTRANSCRIÇÃO:\n[INSERIR TRANSCRIÇÃO AQUI]"
+  },
+  {
+    "slug": "episodio-para-post-de-blog",
+    "title": "Transformar episódio em post de blog otimizado",
+    "category": "content-marketing",
+    "categoryLabel": "Marketing de Conteúdo",
+    "description": "Converte a transcrição de um episódio de podcast em um artigo de blog completo, com SEO, introdução envolvente e chamada para ação.",
+    "useCases": [
+      "Podcasters que querem reaproveitar conteúdo em texto",
+      "Equipes de conteúdo com produção de áudio recorrente",
+      "Criadores que desejam ranquear no Google com seu conteúdo"
+    ],
+    "tags": ["podcast", "blog", "SEO", "repurposing"],
+    "featured": true,
+    "prompt": "Você é um redator especialista em SEO e repurposing de conteúdo.\n\nCom base na transcrição do episódio abaixo, crie um artigo de blog completo seguindo esta estrutura:\n\n**Título SEO** (inclua a palavra-chave principal)\n**Meta descrição** (até 155 caracteres)\n\n---\n\n**Introdução** (gancho + promessa do conteúdo, 2-3 parágrafos)\n\n**[Seção 1: Tópico Principal]**\n[Desenvolvimento com exemplos e citações diretas do episódio]\n\n**[Seção 2: Insight Chave]**\n[Desenvolvimento]\n\n**[Seção 3: Aplicação Prática]**\n[Como o leitor pode aplicar o que aprendeu]\n\n**Conclusão + CTA**\n(encerramento + convite para ouvir o episódio completo)\n\nRegras:\n- Tom conversacional mas informativo\n- Parágrafos curtos (máx. 4 linhas)\n- Inclua 3-5 subtítulos H2 otimizados\n- Palavra-chave principal: [INSERIR PALAVRA-CHAVE]\n\nTRANSCRIÇÃO DO EPISÓDIO:\n[INSERIR TRANSCRIÇÃO AQUI]"
+  },
+  {
+    "slug": "extrator-objecoes-sinais-compra",
+    "title": "Extrator de objeções e sinais de compra",
+    "category": "executive-business",
+    "categoryLabel": "Executivo & Negócios",
+    "description": "Analisa chamadas de vendas para identificar objeções do cliente, sinais de interesse, pontos de dor e recomendações para o próximo contato.",
+    "useCases": [
+      "Análise de calls de vendas B2B ou B2C",
+      "Treinamento de equipe comercial",
+      "Revisão de pipeline e oportunidades de follow-up"
+    ],
+    "tags": ["vendas", "objeções", "CRM", "follow-up"],
+    "featured": true,
+    "prompt": "Você é um especialista em análise de vendas e comportamento do consumidor.\n\nAnalise a transcrição da chamada de vendas abaixo e forneça:\n\n## Análise da Chamada\n\n**Nível de interesse do lead** (Frio / Morno / Quente)\nJustificativa: [explique brevemente]\n\n**Sinais de compra identificados:**\n- [Liste cada sinal com a fala exata que o indica]\n\n**Objeções levantadas:**\n| Objeção | Trecho da chamada | Como foi tratada |\n|---------|------------------|------------------|\n| ...     | \"...\"            | ...              |\n\n**Pontos de dor do cliente:**\n- [Liste os problemas ou frustrações mencionados]\n\n**Recomendações para o próximo contato:**\n1. [Ação específica]\n2. [Ação específica]\n3. [Material a enviar, se relevante]\n\n**Probabilidade estimada de fechamento:** X%\n**Prazo sugerido para follow-up:** [data/período]\n\nTRANSCRIÇÃO DA CHAMADA:\n[INSERIR TRANSCRIÇÃO AQUI]"
+  },
+  {
+    "slug": "cronologia-de-fatos-depoimento",
+    "title": "Cronologia de fatos a partir de depoimento",
+    "category": "legal-professional",
+    "categoryLabel": "Profissional Jurídico",
+    "description": "Extrai e organiza cronologicamente todos os eventos descritos em um depoimento ou transcrição jurídica, identificando inconsistências e pontos críticos.",
+    "useCases": [
+      "Análise de depoimentos em processos cíveis ou criminais",
+      "Preparação de resumos para audiências",
+      "Identificação de contradições em declarações"
+    ],
+    "tags": ["jurídico", "depoimento", "cronologia", "processo"],
+    "featured": true,
+    "prompt": "Você é um assistente jurídico especializado em análise de depoimentos.\n\nAnalise o depoimento/transcrição abaixo e produza:\n\n## Cronologia de Fatos\n\n| Data/Hora | Evento | Fonte (trecho do depoimento) |\n|-----------|--------|------------------------------|\n| ...       | ...    | \"...\"                        |\n\n## Pessoas Mencionadas\n- **[Nome/Referência]**: papel no evento, relação com o depoente\n\n## Locais Mencionados\n- [Local]: contexto em que aparece\n\n## Pontos Críticos e Inconsistências\n- [Descreva qualquer contradição interna, lacuna temporal ou declaração ambígua]\n\n## Termos Técnicos ou Jurídicos Identificados\n- [Termo]: significado contextual\n\n## Observações do Analista\n[Outros aspectos relevantes para o caso]\n\n**Aviso:** Esta análise é um auxílio instrumental. Todas as conclusões devem ser verificadas por profissional habilitado.\n\nDEPOIMENTO/TRANSCRIÇÃO:\n[INSERIR TRANSCRIÇÃO AQUI]"
+  },
+  {
+    "slug": "resumo-executivo-multilingue",
+    "title": "Resumo executivo multilíngue de entrevista",
+    "category": "multilingual",
+    "categoryLabel": "Multilíngue",
+    "description": "Gera um resumo executivo da entrevista em português e inglês, ideal para equipes internacionais ou relatórios para stakeholders globais.",
+    "useCases": [
+      "Entrevistas com clientes ou parceiros internacionais",
+      "Relatórios para investidores estrangeiros",
+      "Equipes distribuídas em múltiplos países"
+    ],
+    "tags": ["multilíngue", "inglês", "resumo executivo", "internacional"],
+    "featured": false,
+    "prompt": "Você é um assistente especializado em síntese e tradução executiva.\n\nCom base na transcrição abaixo, gere um resumo executivo em DOIS idiomas:\n\n---\n### 🇧🇷 Resumo Executivo (Português)\n\n**Contexto:** [Quem, quando, propósito da entrevista]\n**Principais pontos discutidos:**\n- [Ponto 1]\n- [Ponto 2]\n- [Ponto 3]\n**Conclusões e próximos passos:**\n[Síntese objetiva]\n\n---\n### 🇺🇸 Executive Summary (English)\n\n**Context:** [Who, when, purpose of the interview]\n**Key points discussed:**\n- [Point 1]\n- [Point 2]\n- [Point 3]\n**Conclusions and next steps:**\n[Objective synthesis]\n\n---\n\nRegras:\n- Máximo de 250 palavras por idioma\n- Tom neutro e profissional\n- Não inclua opinião ou interpretação\n\nTRANSCRIÇÃO:\n[INSERIR TRANSCRIÇÃO AQUI]"
+  },
+  {
+    "slug": "roteiro-newsletter-podcast",
+    "title": "Roteiro de newsletter a partir de podcast",
+    "category": "content-marketing",
+    "categoryLabel": "Marketing de Conteúdo",
+    "description": "Transforma os highlights de um episódio em uma newsletter pronta para envio, com assunto, abertura pessoal e seção de insights.",
+    "useCases": [
+      "Podcasters com lista de e-mails ativa",
+      "Criadores que querem manter audiência engajada entre episódios",
+      "Equipes de conteúdo com cadência semanal"
+    ],
+    "tags": ["newsletter", "e-mail", "podcast", "engajamento"],
+    "featured": false,
+    "prompt": "Você é um especialista em e-mail marketing e conteúdo editorial.\n\nCrie uma newsletter completa baseada na transcrição do podcast abaixo:\n\n**Assunto do e-mail** (3 opções para teste A/B):\n1. [Opção 1 — curiosidade]\n2. [Opção 2 — benefício direto]\n3. [Opção 3 — pergunta]\n\n**Preview text:** [até 90 caracteres]\n\n---\n\nOlá, [PRIMEIRO NOME]!\n\n[Parágrafo de abertura — tom pessoal, 2-3 frases]\n\n**O que você vai encontrar nesta edição:**\n- [Tópico 1]\n- [Tópico 2]\n- [Tópico 3]\n\n---\n\n**💡 O insight da semana**\n[Extraia o conceito mais valioso do episódio e expanda em 1 parágrafo]\n\n**🎙️ A frase que ficou**\n> \"[Citação marcante do episódio]\"\n— [Nome do convidado/apresentador]\n\n**📌 Para refletir**\n[Uma pergunta para o leitor aplicar o conteúdo]\n\n---\n\n[CTA para ouvir o episódio completo]\n\nAté a próxima,\n[NOME DO APRESENTADOR]\n\nTRANSCRIÇÃO DO EPISÓDIO:\n[INSERIR TRANSCRIÇÃO AQUI]"
+  },
+  {
+    "slug": "extrator-clips-redes-sociais",
+    "title": "Extrator de clips para redes sociais",
+    "category": "content-marketing",
+    "categoryLabel": "Marketing de Conteúdo",
+    "description": "Identifica os melhores trechos da transcrição para transformar em clips curtos para Instagram, TikTok e LinkedIn, com sugestão de legenda.",
+    "useCases": [
+      "Streamers e YouTubers em busca de conteúdo para shorts",
+      "Equipes de social media de podcasts",
+      "Criadores que maximizam o alcance de cada produção"
+    ],
+    "tags": ["clips", "reels", "TikTok", "short-form", "social media"],
+    "featured": false,
+    "prompt": "Você é um estrategista de conteúdo digital especializado em short-form video.\n\nAnalise a transcrição abaixo e identifique os 5 melhores trechos para clips curtos (30-90 segundos).\n\nPara cada clip, forneça:\n\n---\n**Clip [N]**\n\n📍 Trecho indicado:\n\"[Citação exata do trecho — início e fim marcados]\"\n\n⏱️ Duração estimada: [X segundos]\n\n🎯 Por que funciona:\n[Explique o apelo — curiosidade, humor, insight, controvérsia, etc.]\n\n📱 Plataforma ideal: [TikTok / Instagram Reels / LinkedIn / YouTube Shorts]\n\n✍️ Sugestão de legenda:\n[Legenda otimizada para a plataforma, com até 150 caracteres + hashtags relevantes]\n\n🪝 Gancho de abertura sugerido:\n[Frase ou texto de tela inicial para prender atenção nos primeiros 2 segundos]\n\n---\n\nRepita para os 5 clips.\n\nTRANSCRIÇÃO:\n[INSERIR TRANSCRIÇÃO AQUI]"
+  },
+  {
+    "slug": "resumo-caso-juridico",
+    "title": "Resumo de caso jurídico estruturado",
+    "category": "legal-professional",
+    "categoryLabel": "Profissional Jurídico",
+    "description": "Gera um resumo estruturado de um processo a partir de transcrições de audiências, depoimentos ou peças processuais, pronto para revisão do advogado.",
+    "useCases": [
+      "Preparação de resumos antes de audiências",
+      "Onboarding de novos advogados no caso",
+      "Arquivamento e gestão de processos volumosos"
+    ],
+    "tags": ["jurídico", "processo", "audiência", "resumo"],
+    "featured": false,
+    "prompt": "Você é um assistente jurídico sênior com experiência em síntese processual.\n\nCom base na transcrição/peça abaixo, produza um resumo estruturado do caso:\n\n## Identificação\n- **Tipo de ação:** [Cível / Criminal / Trabalhista / Outro]\n- **Partes:** Autor: [nome] | Réu: [nome]\n- **Juízo/Vara:** [se mencionado]\n- **Fase processual:** [Instrução / Julgamento / Recurso / etc.]\n\n## Fatos Essenciais\n[Narrativa objetiva dos fatos em ordem cronológica — máx. 300 palavras]\n\n## Teses Jurídicas em Discussão\n- **Parte autora:** [Argumento central + base legal]\n- **Parte ré:** [Argumento central + base legal]\n\n## Provas e Documentos Mencionados\n- [Documento/prova]: [relevância para o caso]\n\n## Questões em Aberto\n- [Liste pontos não resolvidos ou que requerem atenção]\n\n## Próximos Passos Processuais\n- [Diligência / Prazo / Audiência prevista]\n\n**Aviso legal:** Este resumo é meramente instrumental e não constitui parecer jurídico.\n\nTRANSCRIÇÃO/PEÇA:\n[INSERIR TRANSCRIÇÃO AQUI]"
+  }
+]

@@ -1,0 +1,9 @@
+# Cloudflare Pages — Redirects
+# Com static export + trailingSlash, o Next.js já gera HTMLs para cada rota.
+# Este arquivo garante fallback para 404 customizado e www -> apex redirect.
+
+# Redirecionar www para apex (substitua pelo seu domínio)
+# https://www.tektone-transcripts.com/* https://tektone-transcripts.com/:splat 301
+
+# Fallback 404
+/* /404.html 404
