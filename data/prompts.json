@@ -118,5 +118,125 @@
     "tags": ["jurídico", "processo", "audiência", "resumo"],
     "featured": false,
     "prompt": "Você é um assistente jurídico sênior com experiência em síntese processual.\n\nCom base na transcrição/peça abaixo, produza um resumo estruturado do caso:\n\n## Identificação\n- **Tipo de ação:** [Cível / Criminal / Trabalhista / Outro]\n- **Partes:** Autor: [nome] | Réu: [nome]\n- **Juízo/Vara:** [se mencionado]\n- **Fase processual:** [Instrução / Julgamento / Recurso / etc.]\n\n## Fatos Essenciais\n[Narrativa objetiva dos fatos em ordem cronológica — máx. 300 palavras]\n\n## Teses Jurídicas em Discussão\n- **Parte autora:** [Argumento central + base legal]\n- **Parte ré:** [Argumento central + base legal]\n\n## Provas e Documentos Mencionados\n- [Documento/prova]: [relevância para o caso]\n\n## Questões em Aberto\n- [Liste pontos não resolvidos ou que requerem atenção]\n\n## Próximos Passos Processuais\n- [Diligência / Prazo / Audiência prevista]\n\n**Aviso legal:** Este resumo é meramente instrumental e não constitui parecer jurídico.\n\nTRANSCRIÇÃO/PEÇA:\n[INSERIR TRANSCRIÇÃO AQUI]"
+  },
+  {
+    "slug": "extrator-destaques-entrevista",
+    "title": "Extrator de destaques e momentos-chave de entrevista",
+    "category": "content-marketing",
+    "categoryLabel": "Marketing de Conteúdo",
+    "description": "Extrai os momentos mais impactantes, citações memoráveis e insights únicos de uma entrevista, com timestamps e sugestões de plataforma para clips.",
+    "useCases": [
+      "Podcasters identificando melhores trechos para promoção",
+      "Criadores de conteúdo em busca de clips viralizáveis",
+      "Empresas extraindo insights de entrevistas com clientes ou parceiros"
+    ],
+    "tags": ["entrevista", "destaques", "clips", "podcast", "insights"],
+    "featured": true,
+    "prompt": "Você é um editor de podcast/entrevista especializado em identificar momentos viral-worthy e insights valiosos de transcrições completas.\n\nTAREFA:\nAnalise esta transcrição de entrevista e extraia os destaques mais impactantes, com ênfase em:\n1. Citações memoráveis (com potencial para redes sociais)\n2. Insights de negócio únicos\n3. Histórias/anedotas engajantes\n4. Contradições ou revelações inesperadas\n5. Conclusões acionáveis\n\nRESTRIÇÕES:\n- Cada destaque deve ter timestamp preciso [MM:SS]\n- Inclua 1-2 frases de contexto antes da citação\n- Classifique por tipo: QUOTE | INSIGHT | STORY | SURPRISE | ACTIONABLE\n- Forneça potencial de viralização (1-10)\n- Sugira plataformas ideais (TikTok/YouTube Shorts/LinkedIn/Twitter)\n\nFORMATO DE SAÍDA (JSON):\n{\n  \"highlights\": [\n    {\n      \"timestamp\": \"MM:SS\",\n      \"type\": \"QUOTE|INSIGHT|STORY|SURPRISE|ACTIONABLE\",\n      \"excerpt\": \"citação exata entre 10-30 palavras\",\n      \"context\": \"contexto em 1-2 frases\",\n      \"full_quote\": \"citação completa (até 100 palavras)\",\n      \"virality_score\": 1-10,\n      \"suggested_platforms\": [\"platform1\", \"platform2\"],\n      \"cta_suggestion\": \"call-to-action recomendado\",\n      \"hashtags\": [\"hashtag1\", \"hashtag2\"],\n      \"estimated_engagement\": \"ALTA|MÉDIA|BAIXA\"\n    }\n  ],\n  \"overall_summary\": \"Resumo de 2-3 linhas da entrevista\",\n  \"top_5_insights\": [\"insight1\", \"insight2\", ...]\n}\n\nTRANSCRIÇÃO:\n[INSERIR TRANSCRIÇÃO AQUI]"
+  },
+  {
+    "slug": "sintetizador-multiplas-fontes",
+    "title": "Sintetizador de múltiplas transcrições com análise comparativa",
+    "category": "general-content",
+    "categoryLabel": "Conteúdo Geral",
+    "description": "Analisa 2+ transcrições em paralelo, identificando temas comuns, contradições, gaps e gerando um relatório sintetizado com consenso e divergências marcadas.",
+    "useCases": [
+      "Compilar insights de múltiplas entrevistas com clientes",
+      "Comparar posições de concorrentes através de transcrições",
+      "Gerar relatório de tendências a partir de vários podcasts"
+    ],
+    "tags": ["síntese", "múltiplas fontes", "análise comparativa", "pesquisa"],
+    "featured": true,
+    "prompt": "Você é um analista de pesquisa sênior especializado em sintetizar padrões de múltiplas entrevistas/transcrições.\n\nTAREFA:\nAnalise os [N] transcrições fornecidas e extraia:\n1. Temas comuns (ranked por frequência)\n2. Contradições/tensões entre fontes\n3. Tópicos inesperados\n4. Gaps (o que ninguém mencionou)\n5. Recomendações baseadas em consenso\n\nRESTRIÇÕES:\n- Apenas cite quando há consenso de 2+ fontes\n- Marque discordâncias explicitamente\n- Forneça atribuição de fonte [Transcrição A, Transcrição B]\n- Use frases verbatim com timestamps\n- Separe fatos de interpretações\n\nESTRUTURA DE SAÍDA:\n\n# Síntese de [N] Entrevistas\n\n## Temas Principais (Ranked)\n1. [TEMA] - Mencionado em X/N fontes\n   - Fonte A [MM:SS]: \"citação 1\"\n   - Fonte B [MM:SS]: \"citação 2\"\n   - Síntese: [1-2 frases agregando visão]\n\n## Contradições & Tensões\n| Tema | Fonte A | Fonte B | Potencial Explicação |\n|------|---------|---------|----------------------|\n| ...  | ...     | ...     | ...                  |\n\n## Gaps Identificados\n- Ninguém mencionou [tópico esperado]\n- [N] das [N] fontes não abordaram [tópico]\n\n## Recomendações de Ação\n1. [Ação] - baseada em [X] fontes concordando\n   - Prioridade: ALTA/MÉDIA/BAIXA\n   - Evidência força: [N]/[N] fontes\n\n## Confiabilidade da Síntese\n- Consenso alto (3+ fontes): [M] temas\n- Consenso médio (2 fontes): [N] temas\n- Fonte única: [O] temas (marcados como \"needs verification\")\n\nTRANSCRIÇÕES:\n[INSERIR TRANSCRIÇÕES AQUI]"
+  },
+  {
+    "slug": "extrator-dados-estruturados",
+    "title": "Extrator de dados estruturados de transcrições",
+    "category": "general-content",
+    "categoryLabel": "Conteúdo Geral",
+    "description": "Converte dados não-estruturados de transcrições em CSV/JSON com campos personalizáveis, incluindo confidence scores e referência a timestamps.",
+    "useCases": [
+      "Extrair dados demográficos e comportamentais de pesquisas qualitativas",
+      "Converter testemunhos em tabelas estruturadas para análise",
+      "Extrair especificações técnicas mencionadas em reuniões"
+    ],
+    "tags": ["extração de dados", "CSV", "JSON", "pesquisa", "estruturação"],
+    "featured": false,
+    "prompt": "Você é um especialista em converter dados não-estruturados em formatos tabulares precisos.\n\nTAREFA:\nExtraía dados desta transcrição para o seguinte esquema:\n\nCAMPOS ESPERADOS:\n[\n  {\n    \"field_name\": \"nomeCampo\",\n    \"data_type\": \"text|number|date|boolean|enum\",\n    \"required\": true,\n    \"expected_values\": [\"value1\", \"value2\"]\n  }\n]\n\nRESTRIÇÕES:\n- Se um campo está vazio/ambíguo, marque com: null e confidence: 0.0\n- Se múltiplos valores existem, inclua todos com número_sequência\n- Sempre forneça timestamp [MM:SS] da fonte\n- Adicione confidence_score (0.0-1.0) por campo\n- Marque campos ambíguos com flag: NEEDS_VERIFICATION\n\nFORMATO DE SAÍDA (JSON):\n[\n  {\n    \"field_1\": \"value1\",\n    \"field_1_confidence\": 0.95,\n    \"field_1_source\": \"[MM:SS] exact quote\",\n    \"field_2\": \"value2\",\n    \"field_2_confidence\": 0.6,\n    \"field_2_source\": \"[MM:SS] exact quote\",\n    \"field_2_flag\": \"NEEDS_VERIFICATION - multiple values mentioned\"\n  }\n]\n\nTRANSCRIÇÃO:\n[INSERIR TRANSCRIÇÃO AQUI]"
+  },
+  {
+    "slug": "analisador-sentimento-emocao",
+    "title": "Analisador de sentimento e mudanças emocionais",
+    "category": "executive-business",
+    "categoryLabel": "Executivo & Negócios",
+    "description": "Rastreia mudanças de sentimento, engajamento e emoção ao longo de uma conversa, identificando gatilhos de mudança e recomendações de follow-up.",
+    "useCases": [
+      "Medir satisfação de cliente ao longo de chamadas de suporte",
+      "Identificar momentos críticos de frustração em reuniões",
+      "Priorizar follow-ups baseado em sentimento final"
+    ],
+    "tags": ["sentimento", "emoção", "análise emocional", "satisfação", "follow-up"],
+    "featured": false,
+    "prompt": "Você é um psicólogo e analista de dados especializado em rastrear mudanças emocionais em conversas.\n\nTAREFA:\nCrie uma timeline das mudanças de sentimento/emoção ao longo desta transcrição.\n\nDIMENSÕES A ANALISAR:\n1. Sentimento geral (0-100, negativo→positivo)\n2. Nível de engajamento (0-100, baixo→alto)\n3. Confiança (0-100, baixa→alta)\n4. Frustração (0-100, calmo→frustrado)\n5. Energia (0-100, cansado→energizado)\n\nGATILHOS A IDENTIFICAR:\n- Que pergunta/comentário causou mudança emocional?\n- Qual foi o impacto (magnitude da mudança)?\n- Por quanto tempo durou o efeito?\n- Houve recuperação?\n\nFORMATO DE SAÍDA:\n\n## Timeline Emocional\n\n### Resumo Executivo\n- Sentimento inicial: [score]/100\n- Sentimento final: [score]/100\n- Flutuação máxima: [Δ] pontos\n- Momento crítico: [MM:SS] - [descrição do gatilho]\n\n### Timeline Detalhada\n| Timestamp | Sentimento | Engajamento | Confiança | Frustração | Gatilho | Mudança |\n|-----------|-----------|-------------|-----------|-----------|---------|--------|\n\n### Pontos de Virada\n[Listagem de mudanças positivas e negativas com evidências]\n\n### Recomendações de Follow-up\n- **Reexplore**: [tópicos que geraram frustração]\n- **Aproveite**: [tópicos que geraram energia]\n- **Sensível**: [tópicos que causaram ceticismo]\n\nTRANSCRIÇÃO:\n[INSERIR TRANSCRIÇÃO AQUI]"
+  },
+  {
+    "slug": "sintetizador-feedback-clientes",
+    "title": "Sintetizador de feedback de clientes em prioridades de produto",
+    "category": "executive-business",
+    "categoryLabel": "Executivo & Negócios",
+    "description": "Analisa múltiplas transcrições de clientes e transforma feedback qualitativo em roadmap priorizado com feature requests, pain points e diferenciadores.",
+    "useCases": [
+      "Alimentar product roadmap com feedback de clientes",
+      "Priorizar bugs por frequência de menção",
+      "Gerar relatório de NPS insights para a liderança"
+    ],
+    "tags": ["feedback", "produto", "roadmap", "priorização", "voz do cliente"],
+    "featured": true,
+    "prompt": "Você é um analista de Produto especializado em transformar feedback qualitativo em decisões de produto.\n\nTAREFA:\nAnalise [N] transcrições de clientes e agregue feedback em categorias acionáveis.\n\nCATEGORIAS:\n- Feature Requests: O que querem que construamos?\n- Pain Points: O que dói hoje?\n- Positive Feedback: O que estamos fazendo bem?\n- Objections: Por que NÃO comprariam?\n- Personas: Que tipos de usuários?\n\nRESTRIÇÕES:\n- Agrupe feedback semanticamente similar\n- Rank por frequência (X de N clientes mencionaram)\n- Inclua evidência direta (timestamps + quotes)\n- Separe desejável de necessário\n- Indique urgência (cliente mencionou timeline?)\n\nFORMATO DE SAÍDA:\n\n## Síntese de Feedback - [N] Clientes Entrevistados\n\n### Feature Requests (Ranked por Demanda)\n| Rank | Feature | Demand | Clients | Urgency | Quotes |\n|------|---------|--------|---------|---------|--------|\n\n### Pain Points (Ranked por Severidade × Frequência)\n| Pain Point | Severity | Frequency | Affected Clients | Impact |\n|-----------|----------|-----------|-----------------|--------|\n\n### Positive Feedback (Diferenciadores)\n- **[Feature]**: Mencionado por [N] clientes\n\n### Objections & Concerns\n| Objeção | Clientes | Root Cause | Estratégia |\n|---------|----------|-----------|----------|\n\n### Personas Identificadas\n1. **[Persona A]**\n   - Key Goals\n   - Pain Points\n   - Budget\n   - Clients\n\n### Recomendações de Ação\n1. **URGENT**: Resolver [Pain A]\n2. **HIGH**: Roadmap [Feature A]\n3. **MEDIUM**: Pesquisar [Feature B]\n\nTRANSCRIÇÕES:\n[INSERIR TRANSCRIÇÕES AQUI]"
+  },
+  {
+    "slug": "analisador-tematico-pesquisa",
+    "title": "Analisador temático de pesquisa qualitativa (Braun & Clarke)",
+    "category": "general-content",
+    "categoryLabel": "Conteúdo Geral",
+    "description": "Análise qualitativa usando metodologia de coding temático para identificar padrões, temas emergentes e insights estruturados em pesquisas.",
+    "useCases": [
+      "UX research com rigor acadêmico",
+      "Análise de padrões em entrevistas de usuário",
+      "Gerar arcétipos e personas a partir de dados qualitativos"
+    ],
+    "tags": ["pesquisa qualitativa", "análise temática", "coding", "UX research", "padrões"],
+    "featured": false,
+    "prompt": "Você é um pesquisador qualitativo especializado em análise temática (metodologia Braun & Clarke).\n\nTAREFA:\nAnalise esta(s) transcrição(ões) usando metodologia de coding qualitativo para identificar temas, padrões e insights emergentes.\n\nFASES:\n1. Open Coding: Identifique codes (unidades de significado)\n2. Axial Coding: Agrupe codes em temas relacionados\n3. Selective Coding: Identifique tema core (overarching theme)\n4. Memo-ing: Capture insights e reflexões\n\nRESTRIÇÕES:\n- Explique cada código com definição clara\n- Forneça evidência direta (quotes com speakers)\n- Indique frequência do code\n- Marque insights emergentes (inesperados)\n- Mantenha separação entre dados e interpretação\n\nFORMATO DE SAÍDA:\n\n## Análise Temática de [N] Entrevistas\n\n### Resumo Executivo\n- Total de codes: [N]\n- Total de temas: [M]\n- Tema central (Core Theme): [descrição]\n\n### Codes & Definitions (Open Coding)\n| Code | Definition | Frequency | Example Quotes |\n|------|-----------|-----------|----------------|\n\n### Temas Identificados (Axial Coding)\n#### TEMA 1: [Nome]\n- **Códigos relacionados**: [lista]\n- **Frequência**: X/N interviews\n- **Evidência chave**: [quotes]\n- **Interpretação**: [análise]\n- **Implicações**: [o que significa]\n\n### Tema Central (Selective Coding)\n**[Core Theme Name]**: Uma síntese integrativa\n\n### Insights Emergentes (Surpresas)\n- **[Insight]**: Nenhuma pesquisa anterior mencionou\n  - Evidência: [quotes]\n  - Potencial impacto: [ALTO/MÉDIO/BAIXO]\n\n### Rigor & Limitações\n- Método: Braun & Clarke thematic analysis\n- Saturation: [Atingida após N interviews]\n- Bias potencial: [lista]\n- Generalizabilidade: [Aplicável a quais populações?]\n\nTRANSCRIÇÕES:\n[INSERIR TRANSCRIÇÕES AQUI]"
+  },
+  {
+    "slug": "inteligencia-competitiva-chamadas",
+    "title": "Inteligência competitiva extraída de chamadas e reuniões",
+    "category": "executive-business",
+    "categoryLabel": "Executivo & Negócios",
+    "description": "Extrai informações sobre concorrentes mencionados em chamadas de vendas, identifica posicionamento, pricing e oportunidades de diferenciação.",
+    "useCases": [
+      "Atualizar battle cards com inteligência competitiva",
+      "Rastrear mudanças de positioning de concorrentes",
+      "Informar estratégia de pricing com base em menções"
+    ],
+    "tags": ["inteligência competitiva", "concorrentes", "vendas", "posicionamento", "battle card"],
+    "featured": false,
+    "prompt": "Você é um analista de Inteligência Competitiva especializado em extrair insights de concorrentes de chamadas de vendas e entrevistas.\n\nTAREFA:\nAnalise esta transcrição e extraia inteligência competitiva estruturada.\n\nFOCO:\n- Concorrentes mencionados\n- Posicionamento deles\n- Pontos de preço\n- Recursos que destacam\n- Razões por que cliente os considera vs. nós\n- Nossas oportunidades de diferenciação\n\nRESTRIÇÕES:\n- Apenas cite quando há menção EXPLÍCITA\n- Diferencie FATOS de INTERPRETAÇÕES\n- Forneça timestamp e contexto completo\n- Marque informações \"segundo-mão\"\n- Classifique confiança da informação\n\nFORMATO DE SAÍDA:\n\n## Inteligência Competitiva Extraída\n\n### Concorrentes Mencionados\n\n#### COMPETITOR A - [Nome]\n- **Menções**: [N] vezes\n- **Contexto**: [Por que foi mencionado?]\n- **Posicionamento Percebido**:\n  - Força principal: [Feature/value]\n  - Preço percebido: [Range]\n  - Fraqueza percebida: [Gap]\n\n**Nossa Oportunidade**:\n- [Onde podemos ganhar?]\n\n### Matriz Competitiva\n| Dimensão | Competidor A | Competidor B | Nós | Vencedor |\n|----------|--------------|--------------|-----|----------|\n\n### Win/Loss Intelligence\n**Por que consideram COMPETITOR A?**\n- Razão 1\n- Razão 2\n\n**Por que NÓS temos chance?**\n- Vantagem 1\n- Vantagem 2\n\n### Recomendações de Ação\n1. **BATTLE CARD**: Atualizar positioning\n2. **ROADMAP IMPLICATION**: [Feature opportunity]\n3. **PRICING STRATEGY**: [Recomendação]\n\nTRANSCRIÇÃO:\n[INSERIR TRANSCRIÇÃO AQUI]"
+  },
+  {
+    "slug": "extrator-tarefas-contexto-accountability",
+    "title": "Extrator de tarefas com contexto, impacto e accountability",
+    "category": "executive-business",
+    "categoryLabel": "Executivo & Negócios",
+    "description": "Extrai itens de ação de reuniões com contexto completo, dependências, prioridade e impacto — estruturado em YAML para rastreamento e automação.",
+    "useCases": [
+      "Converter atas de reunião em roadmap executável",
+      "Priorizar tarefas por impacto e urgência",
+      "Rastrear evolução de ações entre múltiplas reuniões"
+    ],
+    "tags": ["tarefas", "ações", "accountability", "reunião", "roadmap"],
+    "featured": false,
+    "prompt": "Você é um especialista em gerenciamento de reuniões que extrai ações com informações suficientes para execução e follow-up.\n\nTAREFA:\nExtraía todos os action items desta reunião com contexto completo.\n\nPARA CADA AÇÃO, FORNEÇA:\n- O QUÊ (ação específica)\n- QUEM (responsável)\n- QUANDO (deadline)\n- POR QUÊ (contexto/impacto)\n- PRECEDÊNCIAS (quais ações dependem disto)\n\nRESTRIÇÕES:\n- Ações devem ser específicas e verificáveis\n- Deadlines devem ser realistas baseadas em contexto\n- Marque dependências para priorizar corretamente\n- Inclua timestamp [MM:SS] onde ação foi atribuída\n- Capture a RAZÃO pela qual importa\n\nFORMATO DE SAÍDA (YAML):\n\n---\nmeeting_title: \"[Título da Reunião]\"\nmeeting_date: \"YYYY-MM-DD\"\ntotal_actions: [N]\ncritical_path_duration: \"[estimated duration]\"\n\nactions:\n  - id: \"A001\"\n    action: \"[Ação específica]\"\n    assigned_to: \"[Pessoa]\"\n    assigned_at: \"[MM:SS]\"\n    due_date: \"YYYY-MM-DD\"\n    priority: \"CRITICAL|HIGH|MEDIUM|LOW\"\n    context: |\n      Por que importa: [razão]\n      Impacto se não fazer: [consequência]\n      Impacto se atrasar: [efeito]\n    success_criteria: |\n      - Critério 1: [verificável]\n      - Critério 2: [testável]\n    dependencies: []\n    related_previous_actions: []\n    notes: \"[Notas adicionais]\"\n\n### Resumo de Dependências\n**Critical Path**: [Sequência de ações que bloqueiam outras]\n**Sequência Recomendada**: [Ordem de execução com paralelos]\n\nTRANSCRIÇÃO:\n[INSERIR TRANSCRIÇÃO AQUI]"
   }
 ]
